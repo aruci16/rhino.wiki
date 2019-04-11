@@ -31,12 +31,12 @@
 * **Discussion regarding the business plan of each project as to decide which is more relevant for the market was made.**
 * **Discussion with each member to point out their skills and strengths was made.**
 * **A workflow plan was generated and division of members in sectors was made.**
-     1. _Aleksandros Ruci, Team Leader, Full-Stack Developer, Database Developer_
-     2. _Grent Mustafa, Co-Team Leader, Full-Stack Developer, Database Developer_
-     3. _Vasjon Done, Lead Graphic Designer, Full-Stack Developer_
-     4. _Elda Hoxha, UX Designer, Content Editor_
-     5. _Marko Doga, Graphic Designer, QA tester_
-     6. _Ajni Shehu, Lead QA tester_
+     1. _Aleksandros Ruci: Team Leader, Full-Stack Developer, Database Developer_
+     2. _Grent Mustafa: Co-Team Leader, Full-Stack Developer, Database Developer_
+     3. _Vasjon Done: Lead Graphic Designer, Full-Stack Developer_
+     4. _Elda Hoxha: UX Designer, Content Editor_
+     5. _Marko Doga: Graphic Designer, QA tester_
+     6. _Ajni Shehu: Lead QA tester_
 * **Mediums of communication were decided and a WhatsApp group was created.**
 * **Main repository rhino was created and shared among team members.**
 
