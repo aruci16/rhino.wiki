@@ -11,33 +11,33 @@
 * **As it was found a very critical aspect of our project, further research regarding technologies to use was made.**
 * **The decision of using React Native for the client side was ruled out due to many disadvantages it had together with the team's lack of resources to provide a proper development environment for that framework.**
 * **Another temporary decision was made to use Java Spring for back-end, Android and PHP for client side.**
-* **Final decision to use MySQL as a Database Management System.**
+* **Final decision to use MySQL as a Database Management System was made.**
 
 ***
 
 # WEEK 3 (17.03.2019-21.03.2019)
-* **YouTack was desided as a medium to manage the task distribution and scheduling.**
+* **YouTack was decided as a medium to manage the task distribution and scheduling.**
 * **Repositories for core application, mobile application and web application were created and distributed among developers.**
 * **Research was made regarding the technologies to used.**
 * **Temporary decision was made to use NodeJS for back-end, React Native and PHP for client side: mobile application and web application respectively.**
 * **Requirements Specifications document was prepared.**
-* **Brainstorming to be very careful in choosing the functional and non-functional requirements.** 
+* **Brainstorming to be very careful in choosing the functional and non-functional requirements was conducted.** 
 
 ***
 
 # WEEK 2 (09.03.2019-15.03.2019)
-* **Proposed several ideas for the project.**
-* **High level discussion and brain storming regarding the features and the complexity each project had.**
-* **Discussion regarding the business plan of each project as to decide which is more relevant for the market.**
-* **Discussion with each member to point out their skills and strengths.**
-* **Generation of a workflow plan and division of members in sectors.**
+* **Several ideas for the project were proposed.**
+* **High level discussion and brain storming regarding the features and the complexity each project had was conducted.**
+* **Discussion regarding the business plan of each project as to decide which is more relevant for the market was made.**
+* **Discussion with each member to point out their skills and strengths was made.**
+* **A workflow plan was generated and division of members in sectors was made.**
      1. _Aleksandros Ruci, Team Leader, Full-Stack Developer, Database Developer_
      2. _Grent Mustafa, Co-Team Leader, Full-Stack Developer, Database Developer_
      3. _Vasjon Done, Lead Graphic Designer, Full-Stack Developer_
      4. _Elda Hoxha, UX Designer, Content Editor_
      5. _Marko Doga, Graphic Designer, QA tester_
      6. _Ajni Shehu, Lead QA tester_
-* **Decided mediums of communication and created a group.**
+* **Mediums of communication were decided and a WhatsApp group was created.**
 * **Main repository rhino was created and shared among team members.**
 
 ***
