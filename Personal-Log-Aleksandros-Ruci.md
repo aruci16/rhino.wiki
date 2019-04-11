@@ -35,8 +35,8 @@
      2. _Grent Mustafa: Co-Team Leader, Full-Stack Developer, Database Developer_
      3. _Vasjon Done: Lead Graphic Designer, Full-Stack Developer_
      4. _Elda Hoxha: UX Designer, Content Editor_
-     5. _Marko Doga: Graphic Designer, QA tester_
-     6. _Ajni Shehu: Lead QA tester_
+     5. _Marko Doga: Graphic Designer, QA Tester_
+     6. _Ajni Shehu: Lead QA Tester_
 * **Mediums of communication were decided and a WhatsApp group was created.**
 * **Main repository rhino was created and shared among team members.**
 
