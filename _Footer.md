@@ -1,2 +1,2 @@
 # Rhino - the discounts Superhero
-Reports for each member is found in their specific Logs
+Reports for each member are found in their specific Logs
