@@ -1,4 +1,12 @@
 Grent's personal rhino's wiki
+# **WEEK 4 (23.03.2019-28.03.2019)**
+* After information gathering and discussion among members we started to write the  first draft for Requirements Specifications document.
+* Everyone contributed on finishing this document.
+* It was decided to use MySQL as DBMS.
+* For the technologies React Native was removed.
+* Another option for the technologies were added on the table:
+  1. Java Spring for back-end
+  2. Android and for client side
 # **WEEK 3 (17.03.2019-21.03.2019)**
 * It was chosen to use YouTrack, a issue tracker designed for agile software teams.
 * After assuring that everyone created an Github account and were familiarized with Git, it were created repositories for: 
