@@ -1,6 +1,6 @@
 Grent's personal rhino's wiki
 # **WEEK 5 (01.04.2019-05.04.2019)**
-* An tutorial for developing in Android was found and shared among the team members.
+* A tutorial for developing in Android was found and shared among the team members.
 * Since most of developers in the team are more familiarized with PHP, a discussion was made for using Php for core and client side, creating and mock mobile application which call a web application, in order not to spend time learning new technologies.
 * Yet no final decision were made.
 * Also an discussion and review on Use Cases and all possible user interactions and transactions were made.
