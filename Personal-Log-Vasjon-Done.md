@@ -15,13 +15,13 @@
 
 # WEEK 3 (17.03.2019-21.03.2019)
 * **Researching about the graphic parts of the mobile and core application.**
-* **Choosing the color palette and the general theme of the layout of which the application will follow. **
+* **Choosing the color palette and the general theme of the layout of which the application will follow.**
 * **Research was made regarding the technologies to used.**
 * **Discussing about which high level languages and frameworks to use with the team.**
 * **Temporary decision was made to use:
  1. NodeJS for back-end
  2. React Native for client side for the customers: mobile application
- 3. PHP for client side for the business and user administrators: web application **
+ 3. PHP for client side for the business and user administrators: web application**
 
 ***
 
