@@ -18,10 +18,10 @@
 * **Choosing the color palette and the general theme of the layout of which the application will follow.**
 * **Research was made regarding the technologies to used.**
 * **Discussing about which high level languages and frameworks to use with the team.**
-* **Temporary decision was made to use:
- 1. NodeJS for back-end
- 2. React Native for client side for the customers: mobile application
- 3. PHP for client side for the business and user administrators: web application**
+* **Temporary decision was made to use:**
+<br> **1. NodeJS for back-end**
+<br>**2. React Native for client side for the customers: mobile application**
+<br> **3. PHP for client side for the business and user administrators: web application**
 
 ***
 
