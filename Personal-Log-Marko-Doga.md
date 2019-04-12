@@ -17,7 +17,7 @@
 * After rethinking about the technology we chose java for back-end , Android and Php for front-end.
 
 **Week 5**
-* We made a review on Use cases.
+* We started learning on Use cases.
 * User interactions and transactions were determined.
 * A proposition was discussed to use Php for both front=end and back-end.
 * We downloaded tutorials about learning programming with java for android in case we decide permanently to use it for front-end.
