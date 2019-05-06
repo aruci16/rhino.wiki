@@ -1,3 +1,23 @@
+# WEEK 9 (29.04.19 - 3.05.19)
+* **Entity Relationship Diagram was prepared for the project.**
+* **Based on ERD, Data Definition statements were written in SQL for our projects database.**
+* **Class Diagram was prepared for the project.**
+* **Models(Plain Old PHP Objects) were created in the source code based on Class Diagram.**
+* **Data Flow Diagram was prepared for the project.**
+
+# WEEK 8 (22.04.19 - 26.04.19)
+* **Preparations and discussions for the second draft of the documentation of the project were done.**
+* **Research for tutorials about Software Design and Diagrams was made and those tutorials were distributed among team members.**
+* **Every team member was assigned a set of Diagrams to implement for the project**
+* **It was decided that after every team member finishes his work on the diagrams, the whole team is going to revise the work done and make the necessary changes.**
+
+# WEEK 7 (15.04.19 - 19.04.19)
+* **Midterm exam.**
+
+# WEEK 6 (08.04.19 - 12.04.19)
+* **We did some research and asked developers working in Laravel if it was good choice to use for our project.**
+* **The final decision regarding the programming language the team is going to use to implement the project was made. Raw PHP is going to be used since it is versatile, we are already familiar with it, and it can run our webapp in all kinds of web browsers.**
+
 # WEEK 5 (01.04.2019-05.04.2019)
 * **Review on Use Cases was made.**
 * **Another proposition of using PHP for both core and client side and call a web application using a mobile application was reviewed, keeping in mind that as a startup, we need to decrease as much as possible development time.**
