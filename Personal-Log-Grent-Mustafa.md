@@ -1,4 +1,9 @@
 Grent's personal rhino's wiki
+# **WEEK 9 (29.04.19 - 3.05.19)**
+* So far I have finished User Scenarios,User Scenarios Extended, User Cases, User Cases Diagrams which will be added to the Requirements Specification document.
+* Based from the ERD we have started to structure our database, creating the primary tables and their relationships.
+* For the code we have discussed to use the Model-View-Controller (MVC),an architectural pattern.
+* Further reading were made about Laravel framework.
 # **WEEK 8 (22.04.19 - 26.04.19)**
 * Second draft of the Requirements Specification has started.
 * For the second draft we should add the Software Design / Diagrams, which include preparing:
