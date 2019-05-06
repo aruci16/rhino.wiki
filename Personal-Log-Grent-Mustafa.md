@@ -1,6 +1,6 @@
 Grent's personal rhino's wiki
 # **WEEK 6 (08.04.19 - 12.04.19)**
-*Midterm Week
+* Midterm Week
 # **WEEK 5 (01.04.2019-05.04.2019)**
 * A tutorial for developing in Android was found and shared among the team members.
 * Since most of developers in the team are more familiarized with PHP, a discussion was made for using Php for core and client side, creating and mock mobile application which call a web application, in order not to spend time learning new technologies.
