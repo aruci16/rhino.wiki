@@ -16,7 +16,7 @@ Grent's personal rhino's wiki
 12. Object Diagram
 13. Data flow Diagram
 
-* Each of the member were assigned some of these diagram to prepare.
+* Each member were assigned some of these diagram to prepare.
 * In the end all the diagram will be revised and reworked, if needed, in order to finalise the second draft.
 # **WEEK 7 (15.04.19 - 19.04.19)**
 * Midterm Week
