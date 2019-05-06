@@ -1,4 +1,23 @@
 Grent's personal rhino's wiki
+# **WEEK 8 (22.04.19 - 26.04.19)**
+* Second draft of the Requirements Specification has started.
+* For the second draft we should add the Software Design / Diagrams, which include preparing:
+1. User Scenarios
+2. User Scenarios Extended
+3. User Cases
+4. User Cases Diagrams
+5. Activity Diagram
+6. State Diagram
+7. Collaboration Diagram
+8. Sequence Diagram
+9. Class Diagram
+10. DB Schema Diagram
+11. Er diagram
+12. Object Diagram
+13. Data flow Diagram
+
+* Each of the member were assigned some of these diagram to prepare.
+* In the end all the diagram will be revised and reworked, if needed, in order to finalise the second draft.
 # **WEEK 7 (15.04.19 - 19.04.19)**
 * Midterm Week
 # **WEEK 6 (08.04.19 - 12.04.19)**
