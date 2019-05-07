@@ -21,5 +21,23 @@
 * User interactions and transactions were determined.
 * A proposition was discussed to use Php for both front-end and back-end.
 * We downloaded tutorials about learning programming with java for android in case we decide permanently to use it for front-end.
+***
+**Week 6**
+* We made a research if Laravel was a good choice to work on our application.
+* We finally decided for the programming language to use PHP for the application because we are more familiar and it is able to run the webapp in all browsers.
+***
+**Week 7**
+* Midterms
+***
+**Week 8**
+* We made a discussion about the second draft of our project.
+* We made a research about Software Design and Diagrams.
+* We shared the work on the diagrams for each member.
+***
+**Week 9**
+* The ERD diagram was completed for the project.
+* Class diagram was completed.
+* Models were created in the source code.
+* DFD diagram was completed for the project.
 
 
