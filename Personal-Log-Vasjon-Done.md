@@ -1,3 +1,29 @@
+# WEEK 9 (29.04.19 - 3.05.19)
+* **Finished working on the Collaboration and DB Schema Diagram.**
+* **Still working on other assigned diagrams.**
+* **Working on coding on the application.**
+
+***
+
+# WEEK 8 (22.04.19 - 26.04.19)
+* **Working on the second draft of the requirements.**
+* **Researching on developing Android N applications.**
+* **Working on the assigned Software Diagrams.**
+
+***
+
+# WEEK 7 (15.04.19 - 19.04.19)
+* **Midterm week.**
+
+***
+
+# WEEK 6 (08.04.19 - 12.04.19)
+* **Discussing with the members about what language to use in building the web application.**
+* **Working on building the database structure.**
+* **Designing inner icons and other graphics.**
+
+***
+
 # WEEK 5 (01.04.2019-05.04.2019)
 * **Final touch on the logo and icon.**
 * **Researching on developing Android N applications.**
