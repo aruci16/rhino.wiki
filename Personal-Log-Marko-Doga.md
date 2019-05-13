@@ -39,5 +39,9 @@
 * Class diagram was completed.
 * Models were created in the source code.
 * DFD diagram was completed for the project.
-
+***
+**Week 10**
+* Worked and completed drawing activity diagrams.
+* Worked on the second draft to submit on deadline given.
+* Started learning bootstrap programming for the web app.
 
