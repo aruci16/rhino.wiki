@@ -1,3 +1,10 @@
+# WEEK 10 (06.05.19 - 12.05.19)
+* **A fix was made on Entity Relationship Diagram because it did not match with DB Schema Diagram.**
+* **After creating the database in MySQL, a DB Schema Diagram was generated with Reverse Engineering tools.**
+* **Based on Class Diagram, necessary changes were made in the models of the project.**
+* **Final review on all the diagrams worked by all the members of the group was made.**
+* **Final preparation for the second Draft of Project Requirements was done.**
+
 # WEEK 9 (29.04.19 - 3.05.19)
 * **Entity Relationship Diagram was prepared for the project.**
 * **Based on ERD, Data Definition statements were written in SQL for our projects database.**
