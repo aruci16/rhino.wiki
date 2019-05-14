@@ -2,7 +2,7 @@
 * **Finished working on the Component Diagram.**
 * **Working on the layout of the web app.**
 * **Working on coding on the application.**
-* **Reviewing bootstrap templates.**
+* **Reviewing bootstrap templates for the Web Application.**
 
 ***
 # WEEK 9 (29.04.19 - 3.05.19)
