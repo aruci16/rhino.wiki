@@ -1,3 +1,10 @@
+# WEEK 10 (6.05.19 - 10.05.19)
+* **Finished working on the Component Diagram.**
+* **Working on the layout of the web app.**
+* **Working on coding on the application.**
+* **Reviewing bootstrap templates.**
+
+***
 # WEEK 9 (29.04.19 - 3.05.19)
 * **Finished working on the Collaboration and DB Schema Diagram.**
 * **Still working on other assigned diagrams.**
