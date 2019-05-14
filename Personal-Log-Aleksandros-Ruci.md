@@ -17,6 +17,7 @@
      3. _Vasjon Done: Component Diagram, Collaboration Diagram_
      4. _Elda Hoxha: Sequence Diagram_
      5. _Marko Doga: Activity Diagram_
+     5. _Co-Team Leaders were responsible to check all Diagrams worked by the other team members_
 
 # WEEK 8 (22.04.19 - 26.04.19)
 * **Preparations and discussions for the second draft of the documentation of the project were done.**
