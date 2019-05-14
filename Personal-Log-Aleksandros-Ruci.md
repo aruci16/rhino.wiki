@@ -11,6 +11,12 @@
 * **Class Diagram was prepared for the project.**
 * **Models(Plain Old PHP Objects) were created in the source code based on Class Diagram.**
 * **Data Flow Diagram was prepared for the project.**
+* **For the second draft, the distribution of the diagrams to prepare was:**
+     1. _Aleksandros Ruci: Data Flow Diagram, Entity Relationship Diagram, DB Schema Diagram, Class Diagram_
+     2. _Grent Mustafa: Use Case Diagram, Use Scenarios Diagram, State Diagram, Object Diagram, Deployment Diagram_
+     3. _Vasjon Done: Component Diagram, Collaboration Diagram_
+     4. _Elda Hoxha: Sequence Diagram_
+     5. _Marko Doga: Activity Diagram_
 
 # WEEK 8 (22.04.19 - 26.04.19)
 * **Preparations and discussions for the second draft of the documentation of the project were done.**
