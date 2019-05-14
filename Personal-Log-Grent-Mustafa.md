@@ -1,4 +1,9 @@
 Grent's personal rhino's wiki
+# **WEEK 10 (06.05.19 - 12.05.19)**
+* Finished State diagram, Object Diagram and Deployment Diagram and added to second draft of Requirement document.
+* Review and fixes were made to all diagrams made by our group.
+* Based on MVC pattern changes were made to models of the project.
+* Finding Bootstrap templates for the design of the web application.
 # **WEEK 9 (29.04.19 - 3.05.19)**
 * So far I have finished User Scenarios,User Scenarios Extended, User Cases, User Cases Diagrams which will be added to the Requirements Specification document.
 * Based from the ERD we have started to structure our database, creating the primary tables and their relationships.
