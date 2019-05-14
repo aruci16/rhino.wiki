@@ -56,7 +56,12 @@
 * Still working on some other assigned diagrams .
 * Contribution on database structure   .
 
+***
+## WEEK 10 (06.05.2019-10.05.2019)
 
+* Finished  construction of Sequence diagram .
+* Final review of diagrams with the  the group members  .
+* Searching bootstrap templates for the design of the web app.
 
 
 
