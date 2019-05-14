@@ -59,7 +59,7 @@
 ***
 ## WEEK 10 (06.05.2019-10.05.2019)
 
-* Finished  construction of Sequence diagram .
+* Finished  construction of Sequence diagrams .
 * Final review of diagrams with the  the group members  .
 * Searching bootstrap templates for the design of the web app.
 
