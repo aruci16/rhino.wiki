@@ -1,4 +1,4 @@
-# WEEK 10 (14.05.19 - 21.05.19)
+# WEEK 11 (14.05.19 - 21.05.19)
 * **After having all diagrams and documentation ready, we started writing the infrastructure of the code.**
 * **The interface which provides DB connection and query operations was designed and implemented.**
 * **The interface which provides Transaction management was designed and implemented.**
