@@ -1,3 +1,11 @@
+# WEEK 10 (14.05.19 - 21.05.19)
+* **After having all diagrams and documentation ready, we started writing the infrastructure of the code.**
+* **The interface which provides DB connection and query operations was designed and implemented.**
+* **The interface which provides Transaction management was designed and implemented.**
+* **Necessary libraries and open source projects which are going to be used for the Graphical User Interface were collected and tested.**
+* **Every new functionality of the project was tested using unit testing with PHPUnit.** 
+* **According to the ambiguous features that were pointed out while implementing the project, necessary changes were made in the Product Requirements document.**
+
 # WEEK 10 (06.05.19 - 12.05.19)
 * **A fix was made on Entity Relationship Diagram because it did not match with DB Schema Diagram.**
 * **After creating the database in MySQL, a DB Schema Diagram was generated with Reverse Engineering tools.**
