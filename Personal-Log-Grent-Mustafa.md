@@ -1,6 +1,11 @@
 Grent's personal rhino's wiki
+# **WEEK 11 (14.05.19 - 21.05.19)**
+* Starting to organise the structure of the project in order to follow MVC pattern.
+* PDO interface was choose to use for the interaction with the database.
+* Notes taken for fixing the little mistakes from all diagram were taken under consideration and all the necessary  fixes were applied.
+* Started to use PHPUnit for unit testing.
 # **WEEK 10 (06.05.19 - 12.05.19)**
-* Finished State diagram, Object Diagram and Deployment Diagram and added to second draft of Requirement document.
+* Finished State diagram, Object Diagram and added to second draft of Requirement document.
 * Review and fixes were made to all diagrams made by our group.
 * Based on MVC pattern changes were made to models of the project.
 * Finding Bootstrap templates for the design of the web application.
