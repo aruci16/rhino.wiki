@@ -1,4 +1,10 @@
 Grent's personal rhino's wiki
+# **WEEK 12 (22.05.19 - 29.05.19)**
+* The backend for the system is finished.
+* Adding the model folder where all it has all the classes that represents our entities.
+* Creating the database on remotemysql.com and connecting the project, so all members has access with the same database.
+* Creating the needed class for the DBLayer, which has the necessary methods for specific models to query and get responses from the database.
+* Further testing were made using PHPUnit.
 # **WEEK 11 (14.05.19 - 21.05.19)**
 * Starting to organise the structure of the project in order to follow MVC pattern.
 * PDO interface was choose to use for the interaction with the database.
