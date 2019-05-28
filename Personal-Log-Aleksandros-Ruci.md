@@ -1,3 +1,11 @@
+# WEEK 12 (22.05.19 - 28.05.19)
+* **Back end implementation of the project was finished.**
+* **Database layers for business, user and product was implemented.**
+* **Manager layers for business, user and product was implemented.**
+* **Front end and controllers for sing up and login was implemented.**
+* **Every new functionality of the project was tested using unit testing with PHPUnit.** 
+* **Configurations of the server and database were made.**
+
 # WEEK 11 (14.05.19 - 21.05.19)
 * **After having all diagrams and documentation ready, we started writing the infrastructure of the code.**
 * **The interface which provides DB connection and query operations was designed and implemented.**
