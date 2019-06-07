@@ -63,5 +63,7 @@
 * Final review of diagrams with the group members  .
 * Searching bootstrap templates for the design of the web app.
 
+***
+## WEEK 11 (13.05.19 - 17.05.19)
 
-
+* Filled in the database with the  necessary data.
