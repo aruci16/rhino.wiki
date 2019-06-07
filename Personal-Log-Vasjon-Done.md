@@ -1,3 +1,17 @@
+# WEEK 12 (20.05.19 - 24.05.19)
+* **Working on the front-end of the web app.**
+* **Building the customer side of the business/**
+* **Finishing building the front-end for the customer side of the app.**
+
+***
+# WEEK 11 (13.05.19 - 17.05.19)
+* **Working on the front-end of the web app.**
+* **Developing a logo for the web application**
+* **Finishing building the front-end for the business side of the app.**
+* **Building graphic layouts regarding the components of the website.**
+
+***
+
 # WEEK 10 (6.05.19 - 10.05.19)
 * **Finished working on the Component Diagram.**
 * **Working on the layout of the web app.**
