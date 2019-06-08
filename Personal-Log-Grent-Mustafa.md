@@ -1,4 +1,9 @@
 Grent's personal rhino's wiki
+# **WEEK 13 (23.05.19 - 2.06.19)**
+* Working on the final document for the latest fixes.
+* Final changes where made on controller in order the specific pages has the required functionality  and view part.
+* Adding new functionality on core/manager folder.
+* Review the final document.
 # **WEEK 12 (22.05.19 - 29.05.19)**
 * The backend for the system is finished.
 * Adding the model folder where all it has all the classes that represents our entities.
